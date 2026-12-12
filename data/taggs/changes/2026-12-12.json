@@ -1,0 +1,60 @@
+{
+ "added": [],
+ "removed": [],
+ "changed": [
+  {
+   "key": "ACF|2301CAPREP|2301CAPREP",
+   "fields": [
+    "obligated",
+    "expended",
+    "paid",
+    "unliquidated"
+   ],
+   "before": {
+    "obligated": "$5,828,427.00",
+    "expended": "$4,287,562.14",
+    "paid": "$4,287,562.14",
+    "unliquidated": "$1,540,864.86"
+   },
+   "after": {
+    "obligated": "$10,392,071.10",
+    "expended": "$10,392,071.10",
+    "paid": "$10,392,071.10",
+    "unliquidated": "-"
+   }
+  },
+  {
+   "key": "ACF|2401CAPREP|2401CAPREP",
+   "fields": [
+    "obligated",
+    "unliquidated"
+   ],
+   "before": {
+    "obligated": "$6,217,050.00",
+    "unliquidated": "$6,217,050.00"
+   },
+   "after": {
+    "obligated": "$12,434,100.00",
+    "unliquidated": "$12,434,100.00"
+   }
+  },
+  {
+   "key": "ACF|2501CAPREP|2501CAPREP",
+   "fields": [
+    "obligated",
+    "unliquidated"
+   ],
+   "before": {
+    "obligated": "$6,148,951.00",
+    "unliquidated": "$6,148,951.00"
+   },
+   "after": {
+    "obligated": "$12,297,902.00",
+    "unliquidated": "$12,297,902.00"
+   }
+  }
+ ],
+ "reformatted": 0,
+ "against": "2026-12-11.csv",
+ "sha256": "c97eeb438ccfc5549e90e0762a5acb7786338358d27f12a481d5cac7db66bdec"
+}
